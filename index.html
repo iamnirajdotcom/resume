@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akaash Patel - Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            border-left-color: #2563eb;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {}
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-800 dark:text-gray-200 transition-colors duration-500 p-4 md:p-8 lg:p-12">
+    <!-- Main Header -->
+    <header class="bg-white dark:bg-gray-800 rounded-lg shadow-xl py-4 px-6 flex justify-between items-center fixed top-0 left-0 right-0 z-40">
+        <h1 class="text-2xl font-bold text-gray-800 dark:text-gray-200">Resume</h1>
+        <div class="flex items-center space-x-4">
+            <!-- Dark Mode Toggle Button -->
+            <button id="darkModeToggle" class="p-2 rounded-full shadow-md bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white transition-colors duration-500">
+                <i id="darkModeIcon" class="fas"></i>
+            </button>
+        </div>
+    </header>
+
+    <div id="resume-content" class="max-w-4xl mx-auto bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 md:p-10 mt-20 transition-colors duration-500">
+        <!-- Header Section -->
+        <header class="text-center mb-6">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800 dark:text-gray-200 transition-colors duration-500">AAKASH PATEL</h1>
+            <h2 class="text-lg md:text-xl font-semibold text-gray-600 dark:text-gray-400 mt-1 transition-colors duration-500">SOFTWARE ENGINEER</h2>
+            <div class="mt-4 text-sm text-gray-500 flex flex-wrap justify-center items-center gap-2">
+                <span class="flex items-center space-x-1">
+                    <i class="fas fa-envelope text-gray-400"></i>
+                    <a href="mailto:aakash83.official@gmail.com" class="hover:underline">aakash83.official@gmail.com</a>
+                </span>
+                <span class="flex items-center space-x-1">
+                    <i class="fas fa-phone-alt text-gray-400"></i>
+                    <span>+918223910622</span>
+                </span>
+                <span class="flex items-center space-x-1">
+                    <i class="fas fa-map-marker-alt text-gray-400"></i>
+                    <span>Address: Madhya Pradesh, India</span>
+                </span>
+                <span class="flex items-center space-x-1">
+                    <i class="fab fa-linkedin text-gray-400"></i>
+                    <a href="https://linkedin.com/in/ak4shp" class="hover:underline">linkedin.com/in/ak4shp</a>
+                </span>
+                <span class="flex items-center space-x-1">
+                    <i class="fab fa-github text-gray-400"></i>
+                    <a href="https://github.com/ak4shp" class="hover:underline">github.com/ak4shp</a>
+                </span>
+                <span class="flex items-center space-x-1">
+                    <i class="fas fa-link text-gray-400"></i>
+                    <a href="https://diary.aakashpatel.net" class="hover:underline">diary.aakashpatel.net</a>
+                </span>
+            </div>
+        </header>
+
+        <!-- Experience Section -->
+        <section class="mt-8" id="experienceSection">
+            <div class="flex items-center justify-between border-b-2 border-gray-300 dark:border-gray-600 pb-2 mb-4">
+                <h3 class="text-xl md:text-2xl font-bold text-gray-800 dark:text-gray-200 transition-colors duration-500">EXPERIENCE</h3>
+            </div>
+            <div id="experienceContent" class="space-y-4">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 transition-colors duration-500">Software Engineer</h4>
+                        <p class="text-sm text-gray-600 dark:text-gray-400 transition-colors duration-500">Tata Consultancy Services Limited</p>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 text-right transition-colors duration-500">June, 2023 – present<br>Pune, Maharashtra</p>
+                </div>
+                <ul class="list-disc list-inside space-y-2 text-gray-700 dark:text-gray-300 ml-4 transition-colors duration-500">
+                    <li>Built and managed <span class="font-semibold">RESTful APIs</span> for a Manufacturing Execution System (MES) application using <span class="font-semibold">C#</span> and <span class="font-semibold">.NET Core</span>.</li>
+                    <li>Developed a data bridge utility that reduced daily manual work in data syncing by <span class="font-semibold">1 hour</span>.</li>
+                    <li>Refactored existing business logic, <span class="font-semibold">decreasing API response time by 50%</span> through effective management of cache and global client connections.</li>
+                    <li>Created generic business algorithms to integrate and utilize five different <span class="font-semibold">Machine Learning models</span>.</li>
+                    <li>Provided support for over five backend microservices, ensuring <span class="font-semibold">CI/CD operations</span> in both Development and QA environment.</li>
+                    <li>Managed <span class="font-semibold">continuous deployment processes</span> for on-premises servers and Google Cloud Platform’s Cloud Run, while supporting existing Cloud Functions, Storage Transfer Jobs, Storage Buckets, Cloud Scheduler, pub/sub and BigQuery.</li>
+                    <li>Played a key role in developing a <span class="font-semibold">simulation application</span> for an on-site hardware-based system.</li>
+                    <li>Identified and implemented improvements in <span class="font-semibold">team productivity</span>, including repository management, log monitoring and alerting, and adherence to coding standards.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="mt-8" id="educationSection">
+            <h3 class="text-xl md:text-2xl font-bold border-b-2 border-gray-300 dark:border-gray-600 pb-2 transition-colors duration-500">EDUCATION</h3>
+            <div class="mt-4 space-y-4">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 transition-colors duration-500">Bachelor of Technology in Electronics and Communication Engineering</h4>
+                        <p class="text-sm text-gray-600 dark:text-gray-400 transition-colors duration-500">Shri Ram Institute of Science and Technology</p>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 text-right transition-colors duration-500">2019 – 2023<br>Madhya Pradesh, India</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="mt-8" id="projectsSection">
+            <div class="flex items-center justify-between border-b-2 border-gray-300 dark:border-gray-600 pb-2 mb-4">
+                <h3 class="text-xl md:text-2xl font-bold text-gray-800 dark:text-gray-200 transition-colors duration-500">PROJECTS</h3>
+            </div>
+            <div id="projectsContent" class="space-y-4">
+                <!-- Project 1 -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 transition-colors duration-500">Events Island <span class="text-xs text-gray-500 dark:text-gray-400">(Hardware)</span> | <span class="italic text-gray-600 dark:text-gray-400">Arduino, Python, SQLite DB</span></h4>
+                        <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 ml-4 mt-1 transition-colors duration-500">
+                            <li>Developed an RFID-based embedded system to streamline event entry management.</li>
+                            <li>Built RESTful APIs for seamless integration with booking website.</li>
+                        </ul>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 text-right transition-colors duration-500">Dec, 2022 – Mar 2023</p>
+                </div>
+                <!-- Project 2 -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 transition-colors duration-500">PyParikshan <span class="text-xs text-gray-500 dark:text-gray-400">(Quiz app)</span> | <span class="italic text-gray-600 dark:text-gray-400">Python, Tkinter GUI</span></h4>
+                        <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 ml-4 mt-1 transition-colors duration-500">
+                            <li>Created an interactive Windows application using a map-based UI to test general knowledge.</li>
+                        </ul>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 text-right transition-colors duration-500">Jan, 2023 – Feb, 2023</p>
+                </div>
+                <!-- Project 3 -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 transition-colors duration-500">Samvaad Mail <span class="text-xs text-gray-500 dark:text-gray-400">(Custom mail app)</span> | <span class="italic text-gray-600 dark:text-gray-400">Python, SMTP, Tkinter GUI</span></h4>
+                        <ul class="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 ml-4 mt-1 transition-colors duration-500">
+                            <li>Developed a GUI-based email client application for Windows.</li>
+                            <li>Source code: <a href="https://github.com/ak4shp/SamvaadMail" class="text-blue-600 hover:underline">https://github.com/ak4shp/SamvaadMail</a></li>
+                        </ul>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 text-right transition-colors duration-500">Jan, 2023 – Feb 2023</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section class="mt-8" id="technicalSkillsSection">
+            <h3 class="text-xl md:text-2xl font-bold border-b-2 border-gray-300 dark:border-gray-600 pb-2 transition-colors duration-500">TECHNICAL SKILLS</h3>
+            <div class="mt-4 text-gray-700 dark:text-gray-300 space-y-2 transition-colors duration-500">
+                <p><span class="font-semibold">Languages:</span> C#, Python, SQL</p>
+                <p><span class="font-semibold">Frameworks:</span> .NET</p>
+                <p><span class="font-semibold">Developer Tools:</span> Google Cloud Platform, Git, GitLab, DBMS</p>
+                <p><span class="font-semibold">Project Management:</span> Jira, Agile Framework</p>
+                <p><span class="font-semibold">AI Tools:</span> ChatGPT</p>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="mt-8" id="certificationsSection">
+            <h3 class="text-xl md:text-2xl font-bold border-b-2 border-gray-300 dark:border-gray-600 pb-2 transition-colors duration-500">CERTIFICATIONS</h3>
+            <div class="mt-4 text-gray-700 dark:text-gray-300 space-y-2 transition-colors duration-500">
+                <ul class="list-disc list-inside space-y-2">
+                    <li><span class="font-semibold">AWS Cloud Practitioner</span></li>
+                    <li><span class="font-semibold">Google Associate Cloud Engineer</span></li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    
+    <!-- Action Buttons Section -->
+    <div class="max-w-4xl mx-auto mt-6 flex flex-col md:flex-row justify-center items-center gap-4">
+        <a id="downloadBtn" href="https://iamniraj-resume.s3.eu-north-1.amazonaws.com/Aakash_Patel_Software_Engineer__C_Sharp__1_5_years+(1).pdf" target="_blank" class="w-full md:w-auto bg-blue-600 text-white font-semibold py-2 px-4 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-300 ease-in-out flex items-center justify-center space-x-2">
+            <i class="fas fa-download"></i>
+            <span>Download PDF</span>
+        </a>
+        <a id="linkedinShareBtn" href="#" target="_blank" class="w-full md:w-auto bg-blue-800 text-white font-semibold py-2 px-4 rounded-full shadow-lg hover:bg-blue-900 transition-colors duration-300 ease-in-out flex items-center justify-center space-x-2">
+            <i class="fab fa-linkedin"></i>
+            <span>Share on LinkedIn</span>
+        </a>
+        <a id="twitterShareBtn" href="#" target="_blank" class="w-full md:w-auto bg-blue-400 text-white font-semibold py-2 px-4 rounded-full shadow-lg hover:bg-blue-500 transition-colors duration-300 ease-in-out flex items-center justify-center space-x-2">
+            <i class="fab fa-twitter"></i>
+            <span>Share on X</span>
+        </a>
+    </div>
+
+    <!-- JavaScript for Dark Mode and Share -->
+    <script>
+        const root = document.documentElement;
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const darkModeIcon = document.getElementById('darkModeIcon');
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        const downloadBtn = document.getElementById('downloadBtn');
+
+        // Function to apply the correct theme
+        const applyTheme = (isDark) => {
+            if (isDark) {
+                root.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+                darkModeIcon.classList.remove('fa-moon');
+                darkModeIcon.classList.add('fa-sun');
+            } else {
+                root.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+                darkModeIcon.classList.remove('fa-sun');
+                darkModeIcon.classList.add('fa-moon');
+            }
+        };
+
+        // Set initial state based on local storage or system preference
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            applyTheme(true);
+        } else {
+            applyTheme(false);
+        }
+
+        // Toggle theme on button click
+        darkModeToggle.addEventListener('click', () => {
+            const isDark = root.classList.contains('dark');
+            applyTheme(!isDark);
+        });
+        
+        // Toggle mobile navigation on button click
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('hidden');
+        });
+
+        // Social Media Share functionality
+        const pageUrl = window.location.href;
+        const pageTitle = "Akaash Patel's Professional Resume";
+        const shareText = "Check out my professional resume! #SoftwareEngineer #Resume #Hiring";
+
+        const linkedinBtn = document.getElementById('linkedinShareBtn');
+        const twitterBtn = document.getElementById('twitterShareBtn');
+
+        linkedinBtn.href = `https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(pageUrl)}&title=${encodeURIComponent(pageTitle)}&summary=${encodeURIComponent(shareText)}`;
+        twitterBtn.href = `https://twitter.com/intent/tweet?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(shareText)}`;
+    </script>
+</body>
+</html>
